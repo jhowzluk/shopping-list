@@ -1,0 +1,22 @@
+.item {
+display: flex;
+align-items: center;
+gap: 10px;
+padding: 8px;
+border-bottom: 1px solid #eee;
+}
+
+.item.bought span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.item button {
+    margin-left: auto;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
