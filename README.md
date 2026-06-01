@@ -1,25 +1,25 @@
-# Shopping List (Lista de Compras)
+# Shopping List
 
-Uma aplicação simples de lista de compras desenvolvida em React e Vite, que permite adicionar itens com as suas respetivas quantidades, marcar itens como comprados, filtrar a lista e visualizar um resumo totalizador.
+A simple shopping list application built with React and Vite that allows you to add items with their quantities, mark items as bought, filter the list, and view a summary.
 
-## 🚀 Como rodar o projeto
+## 🚀 How to run the project
 
-Siga os passos abaixo para executar o projeto localmente na sua máquina.
+Follow the steps below to run the project locally.
 
-### Pré-requisitos
-Certifique-se de ter o **Node.js** instalado.
+### Prerequisites
+Make sure you have **Node.js** installed.
 
-### Passo a Passo
+### Step by Step
 
-1. **Instalar as dependências:**
-   Abra o terminal na raiz do projeto e execute o comando para instalar todos os pacotes necessários:
+1. **Install dependencies:**
+   Open the terminal in the project root and run:
    
        npm install
 
-2. **Iniciar o servidor de desenvolvimento:**
-   Após a instalação, inicie o projeto com o comando:
+2. **Start the development server:**
+   After installation, start the project with:
    
        npm run dev
 
-3. **Acessar a aplicação:**
-   O terminal vai exibir um link local (geralmente `http://localhost:5173`). Abra esse link no seu navegador para testar a aplicação.
+3. **Access the application:**
+   The terminal will display a local link (usually `http://localhost:5173`). Open it in your browser to use the application.

@@ -36,24 +36,24 @@ function App() {
         <input
           value={name}
           onChange={(e) => setName(e.target.value)}
-          placeholder="Nome do item"
+          placeholder="Item name"
         />
         <input
           type="number"
           value={quantity}
           onChange={(e) => setQuantity(e.target.value)}
         />
-        <button onClick={() => name && quantity > 0 && add()}>Adicionar</button>
+        <button onClick={() => name && quantity > 0 && add()}>Add</button>
       </div>
       <div className="filters">
         <button className={filter === "all" ? "active" : ""} onClick={() => setFilter("all")}>
-          Todos
+          All
         </button>
         <button className={filter === "bought" ? "active" : ""} onClick={() => setFilter("bought")}>
-          Comprados
+          Bought
         </button>
         <button className={filter === "pending" ? "active" : ""} onClick={() => setFilter("pending")}>
-          Pendentes
+          Pending
         </button>
       </div>
       <ul>
@@ -68,7 +68,7 @@ function App() {
           />
         ))}
       </ul>
-      <p>Total: {item.length} | Comprados: {item.filter(i => i.bought).length} | Pendentes: {item.filter(i => !i.bought).length}</p>
+      <p>Total: {item.length} | Bought: {item.filter(i => i.bought).length} | Pending: {item.filter(i => !i.bought).length}</p>
     </div>
   );
 }
